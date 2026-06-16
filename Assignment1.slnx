@@ -1,0 +1,32 @@
+<Solution>
+  <Project Path="Question1/Question01.csproj" Id="d8c3a071-2595-4a1c-bdc8-83ccfed2108e" />
+  <Project Path="Question10/Question10.csproj" Id="ca735bb4-b61c-4b2e-baa7-5a14cf36f70b" />
+  <Project Path="Question11/Question11.csproj" Id="1f536016-e17a-4e2f-adb3-d5011cd75d9d" />
+  <Project Path="Question12/Question12.csproj" Id="00c7ce55-264c-4907-82de-1004b8d692b4" />
+  <Project Path="Question13/Question13.csproj" Id="534f5e80-dbe3-4ae9-855a-f202c69f6be8" />
+  <Project Path="Question14/Question14.csproj" Id="7bf2408d-c7be-444d-8367-b0fdb2262879" />
+  <Project Path="Question15/Question15.csproj" Id="9b57e5b3-df88-4680-8bce-3196f92b8c46" />
+  <Project Path="Question16/Question16.csproj" Id="0b3fcb59-7825-48e6-a701-9bcbb98f1627" />
+  <Project Path="Question17/Question17.csproj" Id="1fd716d2-62a9-4d44-9e4b-1b57aff78ddb" />
+  <Project Path="Question18/Question18.csproj" Id="beab348e-4220-4a44-8084-b69089c20434" />
+  <Project Path="Question19/Question19.csproj" Id="520d8980-4640-4b96-ba6d-18480ccf930e" />
+  <Project Path="Question2/Question02.csproj" Id="dbc795dc-8c86-42ea-ac16-41d29d650087" />
+  <Project Path="Question20/Question20.csproj" Id="91ee85c8-2e2e-4b47-99be-91c199de7efe" />
+  <Project Path="Question21/Question21.csproj" Id="6d2096f7-b1d4-4694-8b13-589fb05b8dc8" />
+  <Project Path="Question22/Question22.csproj" Id="58e20530-d2a7-430f-860a-fd3440d62114" />
+  <Project Path="Question23/Question23.csproj" Id="318c213b-6014-47e3-abb6-a9f4463649cb" />
+  <Project Path="Question24/Question24.csproj" Id="5abb721d-8a92-4c37-aa32-fb06a6e39e4b" />
+  <Project Path="Question25/Question25.csproj" Id="5b8fa0ec-80b4-4fd8-b566-0f4e21ef0c44" />
+  <Project Path="Question26/Question26.csproj" Id="410a9150-0d57-4180-a967-335895e8ed14" />
+  <Project Path="Question27/Question27.csproj" Id="28f1e33f-fc9a-42a8-ac15-84c1f95ca158" />
+  <Project Path="Question28/Question28.csproj" Id="12977f05-0789-4db0-8705-139862c1f526" />
+  <Project Path="Question29/Question29.csproj" Id="3735ffef-b84c-4a23-aac0-458267a32f14" />
+  <Project Path="Question3/Question03.csproj" Id="e0b119b8-14a7-43b3-8ea8-0613bacb6770" />
+  <Project Path="Question30/Question30.csproj" Id="7d1954dd-de4b-46cd-ad27-23c66ea8c7a1" />
+  <Project Path="Question4/Question04.csproj" Id="2eae4ccb-6dce-473b-9bce-cc0b32720393" />
+  <Project Path="Question5/Question05.csproj" Id="24c1c47f-4fdb-4ec9-ade4-bd528fbadcc7" />
+  <Project Path="Question6/Question06.csproj" Id="bc787311-6d4f-48d1-9fa6-de38cac7f4ac" />
+  <Project Path="Question7/Question07.csproj" Id="a7c26723-8737-40e6-8bed-f4cf517bc1d5" />
+  <Project Path="Question8/Question08.csproj" Id="bbc6863b-dfb4-4ece-a2ba-a3f60d83ec14" />
+  <Project Path="Question9/Question09.csproj" Id="a15d0c3a-06ee-417b-be09-a989f96e0095" />
+</Solution>
